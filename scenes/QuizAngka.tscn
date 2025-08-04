@@ -1,0 +1,515 @@
+[gd_scene load_steps=32 format=3 uid="uid://cn3473ng3w1cq"]
+
+[ext_resource type="Script" uid="uid://7gbjckxljuge" path="res://scenes/quiz_angka.gd" id="1_u7lvs"]
+[ext_resource type="Texture2D" uid="uid://ct43jeq8j43n4" path="res://assets/images/Cancel.png" id="2_225km"]
+[ext_resource type="Texture2D" uid="uid://d2ipi31otskb3" path="res://assets/images/Isyarat5.png" id="3_u7lvs"]
+[ext_resource type="Texture2D" uid="uid://cugjada8hotwq" path="res://assets/images/Opsi1.png" id="4_qs2sa"]
+[ext_resource type="Texture2D" uid="uid://ci6yqufaanjk3" path="res://assets/images/Opsi2.png" id="5_cc4fm"]
+[ext_resource type="Texture2D" uid="uid://xjo61a6bpyb4" path="res://assets/images/Opsi3.png" id="6_225km"]
+[ext_resource type="Texture2D" uid="uid://c8l7lneqtbwqx" path="res://assets/images/Opsi5.png" id="7_7b8fa"]
+[ext_resource type="Texture2D" uid="uid://cloiy83by0mxm" path="res://assets/images/CheckMark.png" id="8_225km"]
+[ext_resource type="Texture2D" uid="uid://lqipehbxq0w7" path="res://assets/images/Cancel1.png" id="9_7b8fa"]
+[ext_resource type="Texture2D" uid="uid://gtwp5moa86hb" path="res://assets/images/OpsiC.png" id="10_ev66f"]
+[ext_resource type="Texture2D" uid="uid://5cjvfca3qp6b" path="res://assets/images/star_empty.png" id="11_ojkdr"]
+[ext_resource type="Texture2D" uid="uid://dr4gkxdixt6oq" path="res://assets/images/star_filled.png" id="12_ullpq"]
+[ext_resource type="Texture2D" uid="uid://l0ubq4td53vn" path="res://assets/images/finish_retry.png" id="13_qiflm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ojkdr"]
+bg_color = Color(0.85098, 0.85098, 0.85098, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ullpq"]
+bg_color = Color(0.0784314, 0.807843, 0.258824, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rtvud"]
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jyl65"]
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dl0ir"]
+bg_color = Color(1, 0.898039, 0.85098, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_80ong"]
+bg_color = Color(0.94902, 0.913725, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4ohcu"]
+bg_color = Color(1, 0.827451, 0.772549, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e46rv"]
+bg_color = Color(0.796078, 0.905882, 0.972549, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qiflm"]
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ksqm3"]
+bg_color = Color(0.784314, 0.929412, 0.807843, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_74d07"]
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lq53a"]
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yf718"]
+bg_color = Color(0.0784314, 0.807843, 0.258824, 1)
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1qume"]
+bg_color = Color(0.972549, 0.717647, 0.721569, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rpiy7"]
+bg_color = Color(0.996078, 0.00392157, 0.0196078, 1)
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uo0e3"]
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7xiw6"]
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mn21r"]
+bg_color = Color(1, 0.909804, 0.866667, 1)
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+shadow_size = 5
+shadow_offset = Vector2(5, 5)
+
+[node name="QuizAngka" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_u7lvs")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -259.0
+offset_top = 26.0
+offset_right = 260.0
+offset_bottom = 49.0
+grow_horizontal = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_ojkdr")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ullpq")
+rounded = true
+show_percentage = false
+
+[node name="BtnBack" type="Button" parent="."]
+layout_mode = 1
+offset_right = 78.0
+offset_bottom = 78.0
+icon = ExtResource("2_225km")
+flat = true
+expand_icon = true
+
+[node name="LblQuestion" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -343.0
+offset_top = 309.0
+offset_right = 353.0
+offset_bottom = 450.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "Coba tebak, ini angka berapa?"
+
+[node name="ImgSign" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -203.0
+offset_top = -386.0
+offset_right = 180.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_u7lvs")
+
+[node name="BtnOpt0" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -275.0
+offset_top = 87.0
+offset_right = -110.0
+offset_bottom = 260.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+theme_override_styles/hover = SubResource("StyleBoxFlat_rtvud")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jyl65")
+theme_override_styles/normal = SubResource("StyleBoxFlat_dl0ir")
+text = "1"
+icon = ExtResource("4_qs2sa")
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="BtnOpt1" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 76.0
+offset_top = 77.0
+offset_right = 241.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+theme_override_styles/hover = SubResource("StyleBoxFlat_rtvud")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jyl65")
+theme_override_styles/normal = SubResource("StyleBoxFlat_80ong")
+text = "2"
+icon = ExtResource("5_cc4fm")
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="BtnOpt2" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -271.0
+offset_top = 346.0
+offset_right = -106.0
+offset_bottom = 519.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+theme_override_styles/hover = SubResource("StyleBoxFlat_rtvud")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jyl65")
+theme_override_styles/normal = SubResource("StyleBoxFlat_4ohcu")
+text = "3"
+icon = ExtResource("6_225km")
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="BtnOpt3" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 84.0
+offset_top = 348.0
+offset_right = 249.0
+offset_bottom = 521.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+theme_override_styles/hover = SubResource("StyleBoxFlat_rtvud")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jyl65")
+theme_override_styles/normal = SubResource("StyleBoxFlat_e46rv")
+text = "5"
+icon = ExtResource("7_7b8fa")
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="PanelCorrect" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -359.0
+offset_top = -223.0
+offset_right = 360.0
+offset_bottom = -25.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_qiflm")
+
+[node name="Panel" type="Panel" parent="PanelCorrect"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ksqm3")
+
+[node name="Button" type="Button" parent="PanelCorrect/Panel"]
+layout_mode = 2
+offset_left = 53.0
+offset_top = 92.0
+offset_right = 636.0
+offset_bottom = 167.0
+theme_override_font_sizes/font_size = 42
+theme_override_styles/hover = SubResource("StyleBoxFlat_74d07")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_lq53a")
+theme_override_styles/normal = SubResource("StyleBoxFlat_yf718")
+text = "LANJUTKAN
+"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelCorrect/Panel"]
+layout_mode = 2
+offset_left = 49.0
+offset_right = 479.0
+offset_bottom = 80.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_constants/separation = 15
+
+[node name="TextureRect" type="TextureRect" parent="PanelCorrect/Panel/HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("8_225km")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="PanelCorrect/Panel/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.0901961, 0.796078, 0.203922, 1)
+theme_override_font_sizes/font_size = 42
+text = "Keren Sekali!"
+
+[node name="ColorRect" type="ColorRect" parent="PanelCorrect"]
+visible = false
+layout_mode = 2
+color = Color(0.784314, 0.929412, 0.807843, 1)
+
+[node name="PanelWrong" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -359.0
+offset_top = -411.0
+offset_right = 360.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_qiflm")
+
+[node name="Panel" type="Panel" parent="PanelWrong"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1qume")
+
+[node name="TextureRect1" type="TextureRect" parent="PanelWrong/Panel"]
+layout_mode = 0
+offset_left = 59.0
+offset_top = 3.0
+offset_right = 139.0
+offset_bottom = 83.0
+texture = ExtResource("9_7b8fa")
+
+[node name="TextureRect" type="TextureRect" parent="PanelWrong/Panel"]
+layout_mode = 2
+offset_left = 290.0
+offset_top = 137.0
+offset_right = 380.0
+offset_bottom = 227.0
+texture = ExtResource("10_ev66f")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="PanelWrong/Panel"]
+layout_mode = 2
+offset_left = 147.0
+offset_top = 11.0
+offset_right = 475.0
+offset_bottom = 130.0
+theme_override_colors/font_color = Color(0.921569, 0.196078, 0.137255, 1)
+theme_override_font_sizes/font_size = 42
+text = "Salah
+Jawaban Benar: "
+
+[node name="Button" type="Button" parent="PanelWrong/Panel"]
+layout_mode = 2
+offset_left = 54.0
+offset_top = 266.0
+offset_right = 637.0
+offset_bottom = 341.0
+theme_override_font_sizes/font_size = 42
+theme_override_styles/hover = SubResource("StyleBoxFlat_74d07")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_lq53a")
+theme_override_styles/normal = SubResource("StyleBoxFlat_rpiy7")
+text = "OKE
+"
+
+[node name="ColorRect" type="ColorRect" parent="PanelWrong"]
+visible = false
+layout_mode = 2
+color = Color(0.972549, 0.717647, 0.721569, 1)
+
+[node name="FinishPanel" type="Control" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="FinishPanel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -317.0
+offset_top = 76.0
+offset_right = 301.0
+offset_bottom = 319.0
+grow_horizontal = 2
+alignment = 1
+
+[node name="Star0" type="TextureRect" parent="FinishPanel/HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("11_ojkdr")
+stretch_mode = 3
+
+[node name="Star1" type="TextureRect" parent="FinishPanel/HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("12_ullpq")
+stretch_mode = 3
+
+[node name="Star2" type="TextureRect" parent="FinishPanel/HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("11_ojkdr")
+stretch_mode = 3
+
+[node name="ImgFinish" type="TextureRect" parent="FinishPanel"]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 264.0
+offset_right = 608.0
+offset_bottom = 804.0
+texture = ExtResource("13_qiflm")
+
+[node name="LblFinish" type="Label" parent="FinishPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -329.0
+offset_top = 229.0
+offset_right = 344.0
+offset_bottom = 451.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 45
+text = "Kamu sudah berusaha dengan 
+baik, mari kita ulang kuisnya 
+agar lebih baik!"
+
+[node name="BtnFinish" type="Button" parent="FinishPanel"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -318.0
+offset_top = -164.0
+offset_right = 316.0
+offset_bottom = -89.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 45
+theme_override_styles/hover = SubResource("StyleBoxFlat_uo0e3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7xiw6")
+theme_override_styles/normal = SubResource("StyleBoxFlat_mn21r")
+text = "Selesai"
+
+[connection signal="pressed" from="BtnBack" to="." method="_on_btn_back_pressed"]
+[connection signal="pressed" from="FinishPanel/BtnFinish" to="." method="_on_btn_finish_pressed"]

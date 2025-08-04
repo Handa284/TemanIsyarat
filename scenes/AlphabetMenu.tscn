@@ -1,0 +1,127 @@
+[gd_scene load_steps=7 format=3 uid="uid://erjtrlkdlecq"]
+
+[ext_resource type="Script" uid="uid://cohm5uc72if2v" path="res://scenes/alphabet_menu.gd" id="1_ocks3"]
+[ext_resource type="Texture2D" uid="uid://c0v3gxq0d8m86" path="res://assets/images/Back.png" id="2_v687k"]
+[ext_resource type="Texture2D" uid="uid://cl216rsrq62c7" path="res://assets/images/HurufC.png" id="3_ocks3"]
+[ext_resource type="Texture2D" uid="uid://cdqac5o18bx5i" path="res://assets/images/KameraBtn.png" id="4_ivrpk"]
+[ext_resource type="Texture2D" uid="uid://bnc5v3snrg3s5" path="res://assets/images/Next.png" id="5_tfo8f"]
+[ext_resource type="Texture2D" uid="uid://bdo5p8pfetik2" path="res://assets/images/Back2.png" id="6_vthu1"]
+
+[node name="AlphabetMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ocks3")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BtnBack" type="Button" parent="."]
+layout_mode = 1
+offset_right = 78.0
+offset_bottom = 78.0
+icon = ExtResource("2_v687k")
+flat = true
+expand_icon = true
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -312.0
+offset_top = 310.0
+offset_right = 317.0
+offset_bottom = 451.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 52
+text = "Alphabet"
+horizontal_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 142.0
+offset_top = 432.0
+offset_right = 608.0
+offset_bottom = 898.0
+texture = ExtResource("3_ocks3")
+
+[node name="Description" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -322.0
+offset_top = 914.0
+offset_right = 307.0
+offset_bottom = 1055.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 52
+text = "Ini Huruf C"
+horizontal_alignment = 1
+
+[node name="ARBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 275.0
+offset_top = 1194.0
+offset_right = 440.0
+offset_bottom = 1348.0
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.403922, 0.403922, 0.403922, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+text = "Kamera AR"
+icon = ExtResource("4_ivrpk")
+flat = true
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="NextBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 539.0
+offset_top = 1192.0
+offset_right = 647.0
+offset_bottom = 1346.0
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.404511, 0.404511, 0.404511, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+text = "Selanjutnya"
+icon = ExtResource("5_tfo8f")
+flat = true
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="BackBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 67.0
+offset_top = 1194.0
+offset_right = 175.0
+offset_bottom = 1348.0
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.403922, 0.403922, 0.403922, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+text = "Kembali"
+icon = ExtResource("6_vthu1")
+flat = true
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[connection signal="pressed" from="BtnBack" to="." method="_on_btn_back_pressed"]
+[connection signal="pressed" from="ARBtn" to="." method="_on_ar_btn_pressed"]
+[connection signal="pressed" from="NextBtn" to="." method="_on_next_btn_pressed"]
+[connection signal="pressed" from="BackBtn" to="." method="_on_back_btn_pressed"]
